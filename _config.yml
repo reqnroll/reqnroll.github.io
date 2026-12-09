@@ -32,7 +32,7 @@ plugins:
   - jekyll-sitemap
   - jekyll-relative-links
 
-include: ['_pages']
+include: ['_pages', '.well-known']
 permalink: pretty
 defaults:
   - scope:
