@@ -1,0 +1,8 @@
+# Security policy for reqnroll.net and the Reqnroll project.
+# Please report security vulnerabilities privately through GitHub Security Advisories.
+# We do not run a bug bounty program and do not pay for vulnerability reports.
+
+Contact: https://github.com/reqnroll/Reqnroll/security/advisories/new
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://reqnroll.net/.well-known/security.txt
