@@ -25,7 +25,7 @@ So if you were waiting for the right moment to switch, this is it. We encourage 
 
 We plan to make the first official release of Reqnroll IDE Support in **January 2027**. From then on, the new IDE Support becomes the recommended Reqnroll integration for all three IDEs, and we will start phasing out the old IDE extensions. The old extensions will stay available on the marketplaces as a backup, so you can always go back to them if you need to.
 
-Until then, the preview and the existing integrations can be installed side by side. In Visual Studio and Rider, keep only one of them enabled at a time to avoid conflicting editor features.
+Until then, the preview and the existing integrations can be installed side by side. Keep only one of them enabled at a time to avoid conflicting editor features.
 
 ## Main areas of improvement
 
