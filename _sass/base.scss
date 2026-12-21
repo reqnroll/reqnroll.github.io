@@ -1,0 +1,107 @@
+/* BASE: fonts and plain HTML elements */
+@use "variables" as *;
+
+$site_url: "" !default;
+
+@each $weight, $file in (300: "Light", 400: "Regular", 500: "Medium", 600: "SemiBold", 700: "Bold") {
+  @font-face {
+    font-family: Manrope;
+    font-style: normal;
+    font-weight: $weight;
+    font-display: fallback;
+    src: url($site_url + "/assets/fonts/Manrope-#{$file}.ttf") format("truetype");
+  }
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  background-color: var(--color-background);
+  color: var(--color-body);
+  font-family: var(--font-family-body);
+  font-size: var(--font-size-medium);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-large);
+}
+
+ol,
+ul {
+  box-sizing: border-box;
+}
+
+:where(figure) {
+  margin: 0 0 1em;
+}
+
+/* links: underlined in running text, quieter on hover */
+a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+:root :where(a:hover, a:focus) {
+  color: var(--reqnroll-dark);
+  text-decoration-thickness: 2px;
+}
+
+/* headings */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--color-heading);
+}
+
+h1 {
+  font-size: var(--font-size-xxxx-large);
+  font-weight: var(--font-weight-semi-bold);
+  letter-spacing: -2px;
+  line-height: var(--line-height-xx-small);
+  margin-bottom: var(--space-small);
+}
+
+h2 {
+  font-size: var(--font-size-xxx-large);
+  font-weight: var(--font-weight-semi-bold);
+  letter-spacing: -1px;
+  line-height: var(--line-height-xx-small);
+  margin-top: var(--space-medium);
+  margin-bottom: var(--space-x-small);
+}
+
+h3 {
+  font-size: var(--font-size-xx-large);
+  font-weight: var(--font-weight-semi-bold);
+  letter-spacing: -0.5px;
+  line-height: var(--line-height-x-small);
+  margin-top: var(--space-medium);
+  margin-bottom: var(--space-x-small);
+}
+
+h4 {
+  font-size: var(--font-size-x-large);
+  font-weight: var(--font-weight-semi-bold);
+  letter-spacing: -0.25px;
+  line-height: var(--line-height-x-small);
+  margin-top: var(--space-small);
+  margin-bottom: var(--space-xx-small);
+}
+
+h5 {
+  font-size: var(--font-size-large);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-medium);
+  margin-top: var(--space-small);
+  margin-bottom: var(--space-xx-small);
+}
+
+h6 {
+  font-size: var(--font-size-medium);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-medium);
+  margin-top: var(--space-x-small);
+  margin-bottom: var(--space-xx-small);
+}
+
+/* text helpers */
+.text-center { text-align: center; }
+.text-right { text-align: right; }
+.text-small { font-size: var(--font-size-small); }
+.text-x-small { font-size: var(--font-size-x-small); }

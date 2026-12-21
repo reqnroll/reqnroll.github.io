@@ -1,0 +1,139 @@
+/* LAYOUT PRIMITIVES
+   Small, reusable layout classes. Spacing rules use :where() so that the
+   element styles (headings, paragraphs) keep their own margins. */
+@use "variables" as *;
+
+/* side padding of the page */
+.gutter {
+  padding-right: var(--page-gutter);
+  padding-left: var(--page-gutter);
+
+  > .full-bleed {
+    margin-right: calc(var(--page-gutter) * -1);
+    margin-left: calc(var(--page-gutter) * -1);
+  }
+}
+
+/* children centred at content width, stacked with x-small gaps */
+:root :where(.constrained) > * {
+  margin-block-start: var(--space-x-small);
+  margin-block-end: 0;
+}
+
+:root :where(.constrained) > :first-child {
+  margin-block-start: 0;
+}
+
+:root :where(.constrained) > :last-child {
+  margin-block-end: 0;
+}
+
+.constrained {
+  > :where(:not(.full-bleed)) {
+    max-width: var(--content-size);
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+  > .wide {
+    max-width: var(--wide-size);
+  }
+}
+
+/* children stacked with x-small gaps (no width limit) */
+:root :where(.flow) > * {
+  margin-block-start: var(--space-x-small);
+  margin-block-end: 0;
+}
+
+:root :where(.flow) > :first-child {
+  margin-block-start: 0;
+}
+
+:root :where(.flow) > :last-child {
+  margin-block-end: 0;
+}
+
+.flow > .centered {
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+/* children in a wrapping row */
+:root :where(.cluster) {
+  gap: var(--space-x-small);
+}
+
+body .cluster {
+  display: flex;
+}
+
+.cluster {
+  flex-wrap: wrap;
+  align-items: center;
+
+  > :is(*, div) {
+    margin: 0;
+  }
+
+  &.nowrap { flex-wrap: nowrap; }
+  &.justify-center { justify-content: center; }
+  &.justify-end { justify-content: flex-end; }
+  &.justify-between { justify-content: space-between; }
+}
+
+/* side-by-side columns that stack on narrow screens;
+   a column with a fixed width sets flex-basis in its section's style */
+:root :where(.columns) {
+  gap: var(--space-x-small);
+}
+
+body .columns {
+  display: flex;
+}
+
+.columns {
+  box-sizing: border-box;
+  flex-wrap: wrap;
+  align-items: normal;
+
+  > * {
+    flex-grow: 1;
+    min-width: 0;
+    margin: 0;
+    overflow-wrap: break-word;
+    word-break: break-word;
+  }
+
+  > .align-center {
+    align-self: center;
+    width: 100%;
+  }
+
+  > .align-bottom {
+    align-self: flex-end;
+    width: 100%;
+  }
+
+  @media (max-width: $bp-columns - 1px) {
+    > * {
+      flex-basis: 100% !important;
+    }
+  }
+
+  @media (min-width: $bp-columns) {
+    flex-wrap: nowrap;
+
+    > * {
+      flex-basis: 0;
+    }
+
+    > .fixed {
+      flex-grow: 0;
+    }
+  }
+}
+
+.centered {
+  clear: both;
+}
