@@ -1,5 +1,4 @@
-/* POST LIST */
-// style for paged post lists in index and in /news
+/* POST LIST: paged post lists on the news pages */
 
 .missing-image {
   background-color: rgb(220, 220, 220);
@@ -7,12 +6,16 @@
   width: 100%;
 }
 
-.paging-buttons{
+.post-list__footer {
+  padding: 20px 20px 0 20px;
+}
+
+.paging-buttons {
   width: 100%;
   display: flex;
   gap: 10px;
 }
 
-.rss-subscribe{
-  font-size: var(--wp--preset--font-size--small);
+.rss-subscribe {
+  font-size: var(--font-size-small);
 }

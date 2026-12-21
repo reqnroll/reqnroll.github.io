@@ -1,10 +1,8 @@
 $site_url: "" !default;
-@use "../assets/kortez-fse/style.css";
 @use "variables";
-@use "legacy2";
-@use "legacy1" with ($site_url: $site_url);
-
-@use "common";
+@use "base" with ($site_url: $site_url);
+@use "layout";
 @use "structure";
+@use "components" with ($site_url: $site_url);
 @use "post-list";
 @use "special-pages";

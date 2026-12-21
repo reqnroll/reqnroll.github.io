@@ -6,25 +6,25 @@ permalink: /sponsorship/
 
 We are thankful to our sponsors who support the Reqnroll open-source project. Read more about the sponsorship tiers and benefits in the [Sponsorship Model](#sponsorship-model) section below.
 
-<h3 class="wp-block-heading has-text-align-center" id="gold-sponsors">Gold Sponsors</h3>
+<h3 class="text-center" id="gold-sponsors">Gold Sponsors</h3>
 
-<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-1 wp-block-columns-is-layout-flex">
-<div class="wp-block-column is-vertically-aligned-center is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:33.33%">
-<figure class="wp-block-image aligncenter size-medium"><a href="https://www.specsolutions.eu/"><img decoding="async" width="300" height="100" src="{{ site.url }}/assets/images/specsolutions-logo-300x100.webp" alt="Spec Solutions sponsors Reqnroll by providing at least 20h of work per month by Gáspár and hosts the website" class="wp-image-314" style="object-fit:cover" title="Spec Solutions sponsors Reqnroll by providing at least 20h of work per month by Gáspár and hosts the website" /></a></figure>
+<div class="gold-sponsor columns">
+<div class="gold-sponsor__logo fixed align-center flow">
+<figure class="centered"><a href="https://www.specsolutions.eu/"><img decoding="async" width="300" height="100" src="{{ site.url }}/assets/images/specsolutions-logo-300x100.webp" alt="Spec Solutions sponsors Reqnroll by providing at least 20h of work per month by Gáspár and hosts the website" title="Spec Solutions sponsors Reqnroll by providing at least 20h of work per month by Gáspár and hosts the website" /></a></figure>
 </div>
 
-<div class="wp-block-column is-vertically-aligned-bottom is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:66.66%">
-<p class="has-small-font-size"><strong><a href="https://www.specsolutions.eu/">Spec Solutions</a></strong> is a consulting company for services provided by Gáspár Nagy and partners. They provide BDD training and coaching services and offer a product called SpecSync. <a href="https://www.specsolutions.eu/specsync/">SpecSync</a> integrates the BDD process with Azure DevOps or Jira by connecting and synchronizing the BDD scenarios with Test Cases and by publishing test execution results to them. With this, the development and testing activities remain transparent and traceable for all stakeholders.</p>
+<div class="gold-sponsor__text fixed align-bottom flow">
+<p class="text-small"><strong><a href="https://www.specsolutions.eu/">Spec Solutions</a></strong> is a consulting company for services provided by Gáspár Nagy and partners. They provide BDD training and coaching services and offer a product called SpecSync. <a href="https://www.specsolutions.eu/specsync/">SpecSync</a> integrates the BDD process with Azure DevOps or Jira by connecting and synchronizing the BDD scenarios with Test Cases and by publishing test execution results to them. With this, the development and testing activities remain transparent and traceable for all stakeholders.</p>
 
 
 
-<p class="has-small-font-size">Spec Solutions sponsors Reqnroll by providing at least 20h of work per month by Gáspár and hosts the website.</p>
+<p class="text-small">Spec Solutions sponsors Reqnroll by providing at least 20h of work per month by Gáspár and hosts the website.</p>
 </div>
 </div>
 
 
 
-<h3 class="wp-block-heading has-text-align-center" id="silver-sponsors">Silver Sponsors</h3>
+<h3 class="text-center" id="silver-sponsors">Silver Sponsors</h3>
 
 
 
@@ -38,9 +38,9 @@ We are thankful to our sponsors who support the Reqnroll open-source project. Re
 
 
 
-<h3 class="wp-block-heading has-text-align-center" id="supporters">Supporters</h3>
+<h3 class="text-center" id="supporters">Supporters</h3>
 
-<div class="wp-block-group is-content-justification-center is-layout-flex wp-container-core-group-is-layout-7 wp-block-group-is-layout-flex">
+<div class="supporters cluster justify-center">
 <p>Adam Lenda</p>
 <p>Gáspár Nagy</p>
 <p>NCrunch</p>

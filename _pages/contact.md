@@ -25,7 +25,7 @@ Subscribe to our newsletter to receive news & announcement about Reqnroll!
   <style type="text/css">
         #mc_embed_signup{background:#fff; false;clear:left; width: 600px;}
         #mc-embedded-subscribe{
-            background-color: var(--wp--preset--color--accent)!important;border-radius: 0.375em;border-width: 0;color: var(--wp--preset--color--accent-text)!important;padding: 0px 30px;
+            background-color: var(--color-accent)!important;border-radius: 0.375em;border-width: 0;color: var(--color-accent-text)!important;padding: 0px 30px;
         }
 </style>
 <div id="mc_embed_signup">
@@ -51,4 +51,4 @@ Subscribe to our newsletter to receive news & announcement about Reqnroll!
 </form>
 </div>
 <script type="text/javascript" src="//s3.amazonaws.com/downloads.mailchimp.com/js/mc-validate.js"></script><script type="text/javascript">(function($) {window.fnames = new Array(); window.ftypes = new Array();fnames[1]='FNAME';ftypes[1]='text';fnames[2]='LNAME';ftypes[2]='text';fnames[0]='EMAIL';ftypes[0]='email';fnames[3]='ADDRESS';ftypes[3]='address';fnames[4]='PHONE';ftypes[4]='phone';fnames[5]='BIRTHDAY';ftypes[5]='birthday';}(jQuery));var $mcj = jQuery.noConflict(true);</script></div>
-<p class="has-x-small-font-size">By submitting your information, you’re giving us permission to email you. You may unsubscribe at any time.</p>
+<p class="text-x-small">By submitting your information, you’re giving us permission to email you. You may unsubscribe at any time.</p>
