@@ -984,11 +984,13 @@ a:where(:not(.wp-element-button)) {
 }
 
 :root :where(a:where(:not(.wp-element-button)):hover) {
-    color: var(--wp--preset--color--hover);
+    color: var(--reqnroll-dark);
+    text-decoration-thickness: 2px;
 }
 
 :root :where(a:where(:not(.wp-element-button)):focus) {
-    color: var(--wp--preset--color--hover);
+    color: var(--reqnroll-dark);
+    text-decoration-thickness: 2px;
 }
 
 h1 {
@@ -1064,7 +1066,7 @@ h6 {
 
 :root :where(.wp-element-button:hover, .wp-block-button__link:hover) {
     background-color: var(--wp--preset--color--hover);
-    color: #ffffff;
+    color: var(--wp--preset--color--accent-text);
 }
 
 :root :where(.wp-element-button:focus, .wp-block-button__link:focus) {
@@ -1699,7 +1701,7 @@ h6 {
 }
 
 .wp-elements-82b5603708064b06546400967d8e01c5 a:where(:not(.wp-element-button)) {
-    color: var(--wp--preset--color--primary);
+    color: var(--wp--preset--color--accent-text);
 }
 
 .wp-container-content-3 {

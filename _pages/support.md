@@ -25,7 +25,7 @@ Get support for using Reqnroll and contribute to the sustainability of the open-
 
 
 <div class="wp-block-buttons is-horizontal is-content-justification-center is-layout-flex wp-container-core-buttons-is-layout-2 wp-block-buttons-is-layout-flex">
-<div class="wp-block-button has-custom-width wp-block-button__width-100 has-custom-font-size has-x-large-font-size" style="letter-spacing:0.4em"><a class="free-button wp-block-button__link has-white-color has-secondary-background-color has-text-color has-background no-border-radius wp-element-button" href="https://github.com/reqnroll/Reqnroll" style="padding-top:28px;padding-bottom:28px" target="_blank" rel="noopener"><strong>FREE</strong></a></div>
+<div class="wp-block-button has-custom-width wp-block-button__width-100 has-custom-font-size has-x-large-font-size" style="letter-spacing:0.4em"><a class="free-button wp-block-button__link has-body-color has-secondary-background-color has-text-color has-background no-border-radius wp-element-button" href="https://github.com/reqnroll/Reqnroll" style="padding-top:28px;padding-bottom:28px" target="_blank" rel="noopener"><strong>FREE</strong></a></div>
 </div>
 
 
